@@ -1,0 +1,46 @@
+body {
+    background-color: #2ee4e4;
+}
+
+
+.navPart2 {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #232F3E;
+    padding: 5px;
+}
+
+.navPart2Item {
+    margin-right: 30px;
+    color: azure;
+    font-size: 14px;
+    font-weight: 600;
+    padding: 3px;
+}
+
+.navPart2Item:hover {
+    background-color: rgb(233, 231, 229);
+    color: #232F3E;
+    border-radius: 5px;
+}
+
+.allProducts-bg {
+    background-color: rgb(210, 218, 243);
+}
+
+.categorySelect {
+    background-color: #d2d5da;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+.categorySelect :hover {
+    transform: scale(1.1);
+    transition: 0.5s ease-in-out;
+}
+
+.imageDesign :hover {
+    transform: scale(1.1);
+    transition: 0.5s ease-in-out;
+    background-color: black;
+}
